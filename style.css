@@ -1,0 +1,295 @@
+/* CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header {
+    background-color: #fff5f8; /* Figma rangiga moslab o‘zgartiring */
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+}
+
+
+.header__wrapper{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+padding: 0 20px;    
+
+}
+
+.logo h1 {
+    color: #fd6178; 
+    font-size: 28px;
+    font-weight: bold;
+    
+}
+
+
+.nav{
+    display: grid;
+    justify-content: end;
+    transition: 0.3s;
+    top: 0;
+    /* backdrop-filter: blur(30px);
+    box-shadow: 0px 0px 30px rgba(255, 255, 255, 0.434); */
+    /* border: 2px solid black;  */
+}
+
+.nav :hover{
+     transform: scale(1.1);
+     
+}
+
+
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    
+    
+    
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+    justify-content: space-between;
+    
+    
+    
+    
+}
+
+.nav ul li a:hover {
+    color: #ff6b81;
+    transform: scale(1.1);
+    /* box-shadow: 0 30px 30px rgb(255, 146, 164); */
+} 
+    
+   
+    
+    
+
+
+.order-btn a {
+    text-decoration: none;
+    background-color: #ff6b81;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+    
+    
+}
+
+.order-btn a:hover {
+    background-color: #ff4b61;
+    transform: scale(1.05);
+    box-shadow: 0 30px 30px rgb(255, 146, 164);
+    
+}
+/* header end */
+
+
+
+/* MAIN /SECTION */
+.hero {
+    background-color: #fff0f5; 
+    padding: 80px 0;
+}
+
+.hero__wrapper{
+    display: flex;
+}
+
+.hero-container:hover{
+    box-shadow: 0 50px 50px rgb(87, 87, 87);
+}
+
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #ff4b61;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 30px;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+.hero-text .btn {
+    text-decoration: none;
+    background-color: #ff6b81;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.hero-text .btn:hover {
+    background-color: #ff4b61;
+    transform: scale(1.05);
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 25px;
+    width: 500px;
+    height: 450px;
+    transition: 0.3s ease-in-out;
+}
+
+.hero-image img:hover{
+  /* box-shadow: 0 30px 30px rgb(255, 146, 164); */
+  filter:drop-shadow(20px 10px 20px rgb(255, 128, 149)) ;
+  transform:scale(1.1);
+}
+
+
+
+.hero-text{
+    transition: 0.3s ease-in-out;
+    
+}
+
+.hero-text:hover{
+    transform:scale(1.1);
+
+}
+
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* 1️⃣ Planshetlar (900px gacha) */
+@media (max-width: 900px) {
+  .header__wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav ul {
+    gap: 15px;
+  }
+
+  .hero__wrapper {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+    max-width: 90%;
+  }
+
+  .hero-image img {
+    width: 400px;
+    height: auto;
+  }
+}
+
+
+/* 2️⃣ Telefonlar (600px gacha) */
+@media (max-width: 600px) {
+  /* Header qismini moslash */
+  .header__wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .order-btn a {
+    padding: 8px 18px;
+    font-size: 15px;
+  }
+
+  /* Hero qismi */
+  .hero {
+    padding: 50px 0;
+  }
+
+  .hero__wrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 15px;
+  }
+
+  .hero-text .btn {
+    padding: 10px 20px;
+  }
+
+  .hero-image img {
+    width: 300px;
+    height: auto;
+  }
+}
+
+
+/* 3️⃣ Juda kichik ekranlar (400px gacha) */
+@media (max-width: 400px) {
+  .logo h1 {
+    font-size: 22px;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .order-btn a {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .hero-image img {
+    width: 250px;
+  }
+}

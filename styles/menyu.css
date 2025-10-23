@@ -1,0 +1,221 @@
+/* CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background-color: rgb(239, 191, 199);
+
+}
+
+
+.header {
+    background-color: #fceaf0; /* Figma rangiga moslab o‘zgartiring */
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+}
+
+
+.hero__wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+padding: 0 20px;    
+
+}
+
+.logo h1 {
+    color: #fd6178; 
+    font-size: 28px;
+    font-weight: bold;
+    
+}
+
+
+.nav{
+    display: grid;
+    justify-content: end;
+    transition: 0.3s;
+    top: 0;
+    /* backdrop-filter: blur(30px);
+    box-shadow: 0px 0px 30px rgba(255, 255, 255, 0.434); */
+    /* border: 2px solid black;  */
+}
+
+.nav :hover{
+     transform: scale(1.1);
+     
+}
+
+
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    
+    
+    
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+    justify-content: space-between;
+    
+    
+    
+    
+}
+
+.nav ul li a:hover {
+    color: #ff6b81;
+    transform: scale(1.1);
+    /* box-shadow: 0 30px 30px rgb(255, 146, 164); */
+} 
+    
+   
+    
+    
+
+
+.order-btn a {
+    text-decoration: none;
+    background-color: #f3afb9;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+    
+    
+}
+
+.order-btn a:hover {
+    background-color: #ff4b61;
+    transform: scale(1.05);
+    box-shadow: 0 30px 30px rgb(248, 98, 123);
+    
+}
+/* header end */
+
+/* Eng tepadagi sarlavha */
+.main-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #f62f6b;
+  font-weight: 700;
+  margin-top: 80px;
+  margin-bottom: 40px;
+}
+
+/* Section qismi */
+.special-flavours {
+  padding: 20px;
+}
+
+/* GRID joylashuvi */
+.flavour-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+/* CARD dizayn */
+.flavour-card {
+  background: #fff;
+  border-radius: 25px;
+  width: 360px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(255, 92, 141, 0.15);
+  transition: all 0.4s ease;
+  text-align: center;
+  overflow: hidden;
+}
+
+.flavour-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 30px rgb(252, 57, 116);
+}
+
+/* Rasm */
+.flavour-card img {
+  width: 100%;
+  height: 250px;
+  border-radius: 20px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: transform 0.4s ease;
+
+}
+
+.flavour-card:hover img {
+  transform: scale(1.08);
+  
+}
+
+/* Matnlar */
+.flavour-card h3 {
+  font-size: 1.4rem;
+  color: #333;
+  margin: 10px 0 8px;
+  font-weight: 600;
+}
+
+.flavour-card .desc {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.price {
+  color: #ff5c8d;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+
+/* 3️⃣ Juda kichik ekranlar (400px gacha) */
+@media (max-width: 400px) {
+  .logo h1 {
+    font-size: 22px;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .order-btn a {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .hero-image img {
+    width: 250px;
+  }
+}

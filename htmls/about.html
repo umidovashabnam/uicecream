@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice-cream</title>
+    <!-- css -->
+    <link rel="stylesheet" href="/styles/about.css">
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+            <div class="logo">
+                <h1>IceCream</h1>
+                
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="/htmls/menyu.html">Menu</a></li>
+                    <li><a href="/htmls/shop.html">Magazin</a></li>
+                    <li><a href="/htmls/about.html">Biz haqimizda</a></li>
+                    <li><a href="/htmls/bog'lanish.html">Biz bilan bog‘lanish</a></li>
+                    
+                </ul>
+            </nav>
+            </div>
+            <div class="order-btn">
+                <!-- <a href="#order">Buyurtma berish</a> -->
+            </div>
+        </div>
+    </header>
+
+<main class="about-section">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="/src/people.svg" alt="Muzqaymoqchilar" />
+    </div>
+    <div class="about-text">
+      <h2>Biz haqimizda</h2>
+      <p><strong>Muzqaymoq Maniyasi</strong> — bu shunchaki muzqaymoq emas, bu bolalik xotiralari va yozning eng yoqimli onlarini birlashtirgan lazzat olamidir. Biz 2017-yilda Toshkentda kichik orzudan boshlangan ishni bugun butun O‘zbekiston bo‘ylab tanilgan brendga aylantirdik.</p>
+
+      <h3>Bizning qadriyatlarimiz</h3>
+      <ul>
+        <li><strong>Tabiiylik:</strong> faqat haqiqiy mevalar, sut va shakar.</li>
+        <li><strong>Halollik:</strong> har bir muzqaymoq ortida mehnat va samimiyat bor.</li>
+        <li><strong>Yangi ta’mlar:</strong> har fasl uchun o‘ziga xos muzqaymoqlar yaratamiz.</li>
+      </ul>
+
+      <h3>Bizning maqsad</h3>
+      <p>Biz uchun muzqaymoq — bu shunchaki taom emas, bu baxtni ulashish san’atidir.</p>
+    </div>
+  </div>
+</main>
+
+<section class="comments">
+  <h2 class="comments-title">Mijozlarimiz fikrlari</h2>
+  <p class="comments-subtitle">Bizning muzqaymoqlarimiz haqida mijozlarimiz nima deydi?</p>
+
+  <div class="comment-cards">
+    <div class="comment-card">
+      <p class="comment-text">“Muzqaymoq Maniyasi”ning ta’mlari juda tabiiy va yoqimli. Bolaligimni eslatadi!</p>
+      <div class="stars">★★★★★</div>
+      <div class="comment-author">
+        <img src="/src/noila opa.jpg" alt="client">
+        <div>
+          <h4>Noila Ilashevna</h4>
+          <span>Baxtli mijoz</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="comment-card">
+      <p class="comment-text">Eng yaxshi muzqaymoq! Har safar yangi lazzat sinab ko‘rish — bu haqiqiy zavq!</p>
+      <div class="stars">★★★★★</div>
+      <div class="comment-author">
+        <img src="/src/dilshodustoz.jpg" alt="client">
+        <div>
+          <h4>Dilshod Dehqonov</h4>
+          <span>Doimiy mijoz</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="comment-card">
+      <p class="comment-text">Ta’mi ajoyib, xizmat tez va xodimlar juda samimiy! Tavsiya qilaman!</p>
+      <div class="stars">★★★★★</div>
+      <div class="comment-author">
+        <img src="/src/ustoz.jpg" alt="client">
+        <div>
+          <h4>Abdullayev Aziz</h4>
+          <span>Yangi mijoz</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="feedback-btn" id="openModal">Fikr-mulohaza yuborish</button>
+
+  <!-- Modal oyna -->
+  <div class="modal" id="feedbackModal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h3>Fikr-mulohaza yuborish</h3>
+      <form>
+        <input type="text" placeholder="Ismingiz" required>
+        <textarea placeholder="Fikringizni yozing..." required></textarea>
+        <button type="submit">Yuborish</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+
+</body>
+</html>

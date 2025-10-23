@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ice-cream</title>
+  <link rel="stylesheet" href="/styles/shop.css">
+  <link rel="stylesheet" href="/styles/shop.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="header__wrapper">
+      <div class="logo">
+        <h1>IceCream</h1>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="/htmls/menyu.html">Menu</a></li>
+          <li><a href="/htmls/shop.html">Magazin</a></li>
+          <li><a href="/htmls/about.html">Biz haqimizda</a></li>
+          <li><a href="/htmls/bog'lanish.html">Biz bilan bog‘lanish</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="magazin-page">
+  <section class="products-section">
+    <h2>Bizning <span>Sevimli</span> Muzqaymoqlarimiz</h2>
+    <p class="subtitle">Eng mashhur muzqaymoqlarni tanlang va shirin lahzadan bahra oling!</p>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="/src/strawberry.jpg" alt="Strawberry Shortcake">
+        <div class="card-body">
+          <h3>Qulupnay Shortcake</h3>
+          <p>Qulupnay qatlami bilan tayyorlangan yumshoq muzqaymoq.</p>
+          <div class="rating">⭐️ 4.9/5</div>
+          <div class="price-cart">
+            <span class="price">$5.29</span>
+            <button class="cart-btn" 
+              data-name="Qulupnay Shortcake" 
+              data-price="5.29" 
+              data-img="/src/strawberry.jpg">
+              <i class="fa fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="/src/chocolade.jpg" alt="Chocolate Brownie">
+        <div class="card-body">
+          <h3>Shokolad Brownie</h3>
+          <p>Boy shokolad ta’mi va mayin brownie bo‘laklari bilan.</p>
+          <div class="rating">⭐️ 4.8/5</div>
+          <div class="price-cart">
+            <span class="price">$5.49</span>
+            <button class="cart-btn" 
+              data-name="Shokolad Brownie" 
+              data-price="5.49" 
+              data-img="/src/chocolade.jpg">
+              <i class="fa fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="/src/vanil.jpg" alt="Vanilla Ice Cream">
+        <div class="card-body">
+          <h3>Vanil Klassik</h3>
+          <p>Qaymoqli vanil muzqaymoq, ustiga olcha bilan bezatilgan.</p>
+          <div class="rating">⭐️ 4.9/5</div>
+          <div class="price-cart">
+            <span class="price">$4.99</span>
+            <button class="cart-btn" 
+              data-name="Vanil Klassik" 
+              data-price="4.99" 
+              data-img="/src/vanil.jpg">
+              <i class="fa fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="/src/kivi.jpg" alt="Kiwi Delight">
+        <div class="card-body">
+          <h3>Kivi Delight</h3>
+          <p>Yangi kivi bo‘laklari bilan bezatilgan shirin sovuqlik.</p>
+          <div class="rating">⭐️ 4.7/5</div>
+          <div class="price-cart">
+            <span class="price">$4.79</span>
+            <button class="cart-btn" 
+              data-name="Kivi Delight" 
+              data-price="4.79" 
+              data-img="/src/kivi.jpg">
+              <i class="fa fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<script>
+  // Mahsulot ma'lumotini localStorage ga saqlash
+  const buttons = document.querySelectorAll('.cart-btn');
+  buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const product = {
+        name: btn.dataset.name,
+        price: btn.dataset.price,
+        img: btn.dataset.img
+      };
+      localStorage.setItem('selectedProduct', JSON.stringify(product));
+      window.location.href = 'karzinka.html';
+    });
+  });
+</script>
+
+</body>
+</html>

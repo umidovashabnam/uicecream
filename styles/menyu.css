@@ -6,14 +6,8 @@
     font-family: 'Poppins', sans-serif;
 }
 
-body{
-  background-color: rgb(239, 191, 199);
-
-}
-
-
 .header {
-    background-color: #fceaf0; /* Figma rangiga moslab o‘zgartiring */
+    background-color: #fff5f8; /* Figma rangiga moslab o‘zgartiring */
     padding: 20px 0;
     box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     position: sticky;
@@ -23,11 +17,10 @@ body{
 }
 
 
-.hero__wrapper{
+.header__wrapper{
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
-    
 }
 
 
@@ -36,7 +29,6 @@ body{
     max-width: 1200px;
     margin: 0 auto;
 padding: 0 20px;    
-
 }
 
 .logo h1 {
@@ -100,7 +92,7 @@ padding: 0 20px;
 
 .order-btn a {
     text-decoration: none;
-    background-color: #f3afb9;
+    background-color: #ff6b81;
     color: #fff;
     padding: 10px 20px;
     border-radius: 25px;
@@ -113,10 +105,13 @@ padding: 0 20px;
 .order-btn a:hover {
     background-color: #ff4b61;
     transform: scale(1.05);
-    box-shadow: 0 30px 30px rgb(248, 98, 123);
+    box-shadow: 0 30px 30px rgb(255, 146, 164);
     
 }
 /* header end */
+
+
+
 
 /* Eng tepadagi sarlavha */
 .main-title {

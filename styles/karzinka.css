@@ -80,7 +80,7 @@ padding: 0 20px;
 }
 
 .nav ul li a:hover {
-    color: #e40eb6;
+    color: #ff6b81;
     transform: scale(1.1);
     /* box-shadow: 0 30px 30px rgb(255, 146, 164); */
 } 
@@ -105,7 +105,7 @@ padding: 0 20px;
 .order-btn a:hover {
     background-color: #ff4b61;
     transform: scale(1.05);
-    box-shadow: 0 30px 30px rgb(255, 78, 107);
+    box-shadow: 0 30px 30px rgb(255, 146, 164);
     
 }
 /* header end */
